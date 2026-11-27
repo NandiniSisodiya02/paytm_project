@@ -1,4 +1,4 @@
-# Footprints
+u# Footprints
 
 **Every journey leaves a Footprint.** Footprints is a mobile-first Delhi–Noida metro navigation prototype that makes route changes easier to understand with a line-coloured map, a searchable station planner, and simple step-by-step directions.
 
@@ -40,3 +40,6 @@ The GPS indicator switches to **Live GPS active** only after the traveller choos
 ## Coverage and accuracy
 
 This is a curated UI prototype, not a live transit service. Route coverage focuses on Blue, Pink and Aqua line corridors around Noida and eastern/central Delhi. Coordinates, map geometry and journey-time estimates are approximate. Platform numbers, gate assignments, live arrivals and service alerts are not included; the interface asks users to verify these on station signage rather than showing unverified details. GPS stop progress only advances near stations when the browser reports an accurate fix; GPS may be unavailable or inaccurate underground. Check official DMRC/NMRC sources before travelling. Footprints is not affiliated with DMRC or NMRC.
+
+
+Off-campus Code :- HWNK9Q
